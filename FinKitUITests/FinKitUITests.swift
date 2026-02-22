@@ -1,13 +1,13 @@
 //
-//  DigitScalerUITests.swift
-//  DigitScalerUITests
+//  FinKitUITests.swift
+//  FinKitUITests
 //
 //  Created by Loy Yee Ko on 2026-02-22.
 //
 
 import XCTest
 
-final class DigitScalerUITests: XCTestCase {
+final class FinKitUITests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

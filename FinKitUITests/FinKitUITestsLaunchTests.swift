@@ -1,13 +1,13 @@
 //
-//  DigitScalerUITestsLaunchTests.swift
-//  DigitScalerUITests
+//  FinKitUITestsLaunchTests.swift
+//  FinKitUITests
 //
 //  Created by Loy Yee Ko on 2026-02-22.
 //
 
 import XCTest
 
-final class DigitScalerUITestsLaunchTests: XCTestCase {
+final class FinKitUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

@@ -12,37 +12,37 @@
 			containerPortal = 1CC9699E2F4B52E0007766B1 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 1CC969A52F4B52E0007766B1;
-			remoteInfo = DigitScaler;
+			remoteInfo = FinKit;
 		};
 		1CC969BE2F4B52E2007766B1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 1CC9699E2F4B52E0007766B1 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 1CC969A52F4B52E0007766B1;
-			remoteInfo = DigitScaler;
+			remoteInfo = FinKit;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		1CC969A62F4B52E0007766B1 /* DigitScaler.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DigitScaler.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		1CC969B32F4B52E2007766B1 /* DigitScalerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigitScalerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		1CC969BD2F4B52E2007766B1 /* DigitScalerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigitScalerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC969A62F4B52E0007766B1 /* FinKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC969B32F4B52E2007766B1 /* FinKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC969BD2F4B52E2007766B1 /* FinKitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinKitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		1CC969A82F4B52E0007766B1 /* DigitScaler */ = {
+		1CC969A82F4B52E0007766B1 /* FinKit */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DigitScaler;
+			path = FinKit;
 			sourceTree = "<group>";
 		};
-		1CC969B62F4B52E2007766B1 /* DigitScalerTests */ = {
+		1CC969B62F4B52E2007766B1 /* FinKitTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DigitScalerTests;
+			path = FinKitTests;
 			sourceTree = "<group>";
 		};
-		1CC969C02F4B52E2007766B1 /* DigitScalerUITests */ = {
+		1CC969C02F4B52E2007766B1 /* FinKitUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DigitScalerUITests;
+			path = FinKitUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +75,9 @@
 		1CC9699D2F4B52E0007766B1 = {
 			isa = PBXGroup;
 			children = (
-				1CC969A82F4B52E0007766B1 /* DigitScaler */,
-				1CC969B62F4B52E2007766B1 /* DigitScalerTests */,
-				1CC969C02F4B52E2007766B1 /* DigitScalerUITests */,
+				1CC969A82F4B52E0007766B1 /* FinKit */,
+				1CC969B62F4B52E2007766B1 /* FinKitTests */,
+				1CC969C02F4B52E2007766B1 /* FinKitUITests */,
 				1CC969A72F4B52E0007766B1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +85,9 @@
 		1CC969A72F4B52E0007766B1 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1CC969A62F4B52E0007766B1 /* DigitScaler.app */,
-				1CC969B32F4B52E2007766B1 /* DigitScalerTests.xctest */,
-				1CC969BD2F4B52E2007766B1 /* DigitScalerUITests.xctest */,
+				1CC969A62F4B52E0007766B1 /* FinKit.app */,
+				1CC969B32F4B52E2007766B1 /* FinKitTests.xctest */,
+				1CC969BD2F4B52E2007766B1 /* FinKitUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1CC969A52F4B52E0007766B1 /* DigitScaler */ = {
+		1CC969A52F4B52E0007766B1 /* FinKit */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1CC969C72F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "DigitScaler" */;
+			buildConfigurationList = 1CC969C72F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "FinKit" */;
 			buildPhases = (
 				1CC969A22F4B52E0007766B1 /* Sources */,
 				1CC969A32F4B52E0007766B1 /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1CC969A82F4B52E0007766B1 /* DigitScaler */,
+				1CC969A82F4B52E0007766B1 /* FinKit */,
 			);
-			name = DigitScaler;
+			name = FinKit;
 			packageProductDependencies = (
 			);
-			productName = DigitScaler;
-			productReference = 1CC969A62F4B52E0007766B1 /* DigitScaler.app */;
+			productName = FinKit;
+			productReference = 1CC969A62F4B52E0007766B1 /* FinKit.app */;
 			productType = "com.apple.product-type.application";
 		};
-		1CC969B22F4B52E2007766B1 /* DigitScalerTests */ = {
+		1CC969B22F4B52E2007766B1 /* FinKitTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1CC969CA2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "DigitScalerTests" */;
+			buildConfigurationList = 1CC969CA2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "FinKitTests" */;
 			buildPhases = (
 				1CC969AF2F4B52E2007766B1 /* Sources */,
 				1CC969B02F4B52E2007766B1 /* Frameworks */,
@@ -131,18 +131,18 @@
 				1CC969B52F4B52E2007766B1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				1CC969B62F4B52E2007766B1 /* DigitScalerTests */,
+				1CC969B62F4B52E2007766B1 /* FinKitTests */,
 			);
-			name = DigitScalerTests;
+			name = FinKitTests;
 			packageProductDependencies = (
 			);
-			productName = DigitScalerTests;
-			productReference = 1CC969B32F4B52E2007766B1 /* DigitScalerTests.xctest */;
+			productName = FinKitTests;
+			productReference = 1CC969B32F4B52E2007766B1 /* FinKitTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		1CC969BC2F4B52E2007766B1 /* DigitScalerUITests */ = {
+		1CC969BC2F4B52E2007766B1 /* FinKitUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1CC969CD2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "DigitScalerUITests" */;
+			buildConfigurationList = 1CC969CD2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "FinKitUITests" */;
 			buildPhases = (
 				1CC969B92F4B52E2007766B1 /* Sources */,
 				1CC969BA2F4B52E2007766B1 /* Frameworks */,
@@ -154,13 +154,13 @@
 				1CC969BF2F4B52E2007766B1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				1CC969C02F4B52E2007766B1 /* DigitScalerUITests */,
+				1CC969C02F4B52E2007766B1 /* FinKitUITests */,
 			);
-			name = DigitScalerUITests;
+			name = FinKitUITests;
 			packageProductDependencies = (
 			);
-			productName = DigitScalerUITests;
-			productReference = 1CC969BD2F4B52E2007766B1 /* DigitScalerUITests.xctest */;
+			productName = FinKitUITests;
+			productReference = 1CC969BD2F4B52E2007766B1 /* FinKitUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 1CC969A12F4B52E0007766B1 /* Build configuration list for PBXProject "DigitScaler" */;
+			buildConfigurationList = 1CC969A12F4B52E0007766B1 /* Build configuration list for PBXProject "FinKit" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1CC969A52F4B52E0007766B1 /* DigitScaler */,
-				1CC969B22F4B52E2007766B1 /* DigitScalerTests */,
-				1CC969BC2F4B52E2007766B1 /* DigitScalerUITests */,
+				1CC969A52F4B52E0007766B1 /* FinKit */,
+				1CC969B22F4B52E2007766B1 /* FinKitTests */,
+				1CC969BC2F4B52E2007766B1 /* FinKitUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		1CC969B52F4B52E2007766B1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 1CC969A52F4B52E0007766B1 /* DigitScaler */;
+			target = 1CC969A52F4B52E0007766B1 /* FinKit */;
 			targetProxy = 1CC969B42F4B52E2007766B1 /* PBXContainerItemProxy */;
 		};
 		1CC969BF2F4B52E2007766B1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 1CC969A52F4B52E0007766B1 /* DigitScaler */;
+			target = 1CC969A52F4B52E0007766B1 /* FinKit */;
 			targetProxy = 1CC969BE2F4B52E2007766B1 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -409,7 +409,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.DigitScaler;
+				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.FinKit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -441,7 +441,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.DigitScaler;
+				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.FinKit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -463,14 +463,14 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.DigitScalerTests;
+				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.FinKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DigitScaler.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DigitScaler";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinKit";
 			};
 			name = Debug;
 		};
@@ -484,14 +484,14 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.DigitScalerTests;
+				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.FinKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DigitScaler.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DigitScaler";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FinKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FinKit";
 			};
 			name = Release;
 		};
@@ -503,14 +503,14 @@
 				DEVELOPMENT_TEAM = C8ZZ6Z8GCX;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.DigitScalerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.FinKitUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = DigitScaler;
+				TEST_TARGET_NAME = FinKit;
 			};
 			name = Debug;
 		};
@@ -522,21 +522,21 @@
 				DEVELOPMENT_TEAM = C8ZZ6Z8GCX;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.DigitScalerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = co.loyyee.FinKitUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = DigitScaler;
+				TEST_TARGET_NAME = FinKit;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1CC969A12F4B52E0007766B1 /* Build configuration list for PBXProject "DigitScaler" */ = {
+		1CC969A12F4B52E0007766B1 /* Build configuration list for PBXProject "FinKit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1CC969C52F4B52E2007766B1 /* Debug */,
@@ -545,7 +545,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1CC969C72F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "DigitScaler" */ = {
+		1CC969C72F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "FinKit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1CC969C82F4B52E2007766B1 /* Debug */,
@@ -554,7 +554,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1CC969CA2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "DigitScalerTests" */ = {
+		1CC969CA2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "FinKitTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1CC969CB2F4B52E2007766B1 /* Debug */,
@@ -563,7 +563,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1CC969CD2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "DigitScalerUITests" */ = {
+		1CC969CD2F4B52E2007766B1 /* Build configuration list for PBXNativeTarget "FinKitUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1CC969CE2F4B52E2007766B1 /* Debug */,
